@@ -1,0 +1,6 @@
+{
+  "name": "Computer Troubleshooting Expert System",
+  "description": "Knowledge Application System using Rule-Based IF-THEN Inference and Case-Based Reasoning (CBR) for diagnosing computer hardware and software faults.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
